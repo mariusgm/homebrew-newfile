@@ -1,6 +1,6 @@
 cask "newfile" do
-  version "0.2.5"
-  sha256 "aa6f4764c283be6fb832689abdb788f62f4884b48b62222614443fb2c41cf41e"
+  version "0.2.6"
+  sha256 "29ec4da6ac3e13b032f08aaefb31afcfb423f2d1cc9bd886fb803be030d70f52"
 
   url "https://github.com/mariusgm/newfile/releases/download/v#{version}/NewFile.dmg"
   name "NewFile"
